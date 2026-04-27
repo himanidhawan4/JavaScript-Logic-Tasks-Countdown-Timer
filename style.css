@@ -1,0 +1,35 @@
+body {
+  background-color: #f5f5f5;
+  font-family: Arial, sans-serif;
+  display: flex;        /*Styled timer display.*/
+  justify-content: center;
+  align-items: center;
+  height:900px;
+}
+
+.timer-container {
+  text-align: center;
+  background: rgb(14, 94, 7);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(157, 227, 161, 0.1);
+}
+
+#timer {
+  font-size: 48px;
+  margin-bottom: 20px;
+  color: #fdf8f8;
+}
+
+.buttons button {
+  margin: 5px;
+  padding: 10px 20px; /*styling buttons*/
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#message {
+  color: rgb(26, 16, 16);
+  font-weight: bold;    /*message style*/
+  margin-top: 15px;
+}
